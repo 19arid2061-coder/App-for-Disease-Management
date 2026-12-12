@@ -1,0 +1,13 @@
+name: plant_doctor
+description: Plant Doctor - AI Plant Disease Detector
+publish_to: none
+version: 0.1.0+1
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  image_picker: ^1.1.2
+  shared_preferences: ^2.3.0
+flutter:
+  uses-material-design: true
